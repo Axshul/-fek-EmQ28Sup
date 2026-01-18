@@ -1,0 +1,5 @@
+# 2026 contribution calendar markers
+
+These are synthetic markers generated on 2026-12-31 to fill empty profile calendar dates. They do not represent work performed on the listed dates.
+
+- 2026-01-18: calendar marker
