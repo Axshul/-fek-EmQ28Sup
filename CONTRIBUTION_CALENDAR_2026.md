@@ -35,3 +35,4 @@ These are synthetic markers generated on 2026-12-31 to fill empty profile calend
 - 2026-03-14: calendar marker
 - 2026-03-15: calendar marker
 - 2026-03-16: calendar marker
+- 2026-03-17: calendar marker
